@@ -15,20 +15,8 @@
 ---
 
 ### 🔗 Links
-- 📘 **Portfolio**: [Notion 포트폴리오](https://notion.so/yourlink)
-- 📂 **Resume**: [이력서 보기 (PDF)](https://your-resume-link.com)
 - 💼 **GitHub**: [github.com/hunrae15](https://github.com/hunrae15)
-- ✉️ **Email**: your@email.com
-
----
-
-### 🧪 Projects
-
-| 프로젝트 | 설명 | 링크 |
-|----------|------|------|
-| 🧠 AI_project | 머신러닝 기반 데이터 분석 실습 | [보기](https://github.com/khr6687/AI_project) |
-| 📊 AI_project2 | sklearn 활용 예측 모델 구축 | [보기](https://github.com/khr6687/AI_project2) |
-| 📚 JavadocTest | Java 문서화 자동 생성 실험 | [보기](https://github.com/khr6687/JavadocTest) |
+- ✉️ **Email**: kim.h.r4674@gmail.com
 
 ---
 
